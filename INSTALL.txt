@@ -1,0 +1,78 @@
+K-SAR 0.1.1 - radar satellites for Kerbal Space Program
+=======================================================
+
+WHAT YOU NEED
+- Kerbal Space Program 1.12.x (the first game, not KSP 2)
+- No other mods are needed
+
+This is an early version. It has been tested on a Mac, but not yet on
+Windows or Linux. Make a copy of your "saves" folder before you start.
+
+
+INSTALL
+1. Close KSP.
+2. Unzip K-SAR-0.1.1.zip.
+3. Open the game folder. In Steam: right-click Kerbal Space Program >
+   Manage > Browse local files.
+4. Open the unzipped "GameData" folder. Copy the "KSAR" folder from it
+   into the game's own "GameData" folder.
+   Do NOT replace the whole GameData folder.
+5. Check that it looks like this:
+
+      Kerbal Space Program/
+         GameData/
+            Squad/        (already there)
+            KSAR/         (new)
+               Icons/
+               Parts/
+               Plugins/
+
+6. Start KSP.
+
+
+BUILD A SATELLITE
+1. In the VAB, find "K-SAR Mk. I" under Science. In a career or science
+   game you must first research it (Experimental Science).
+2. Add a probe core, batteries and plenty of power. The radar uses
+   35 to 60 electric charge per second while it takes images.
+3. Launch to an orbit between 100 and 250 km. An orbit that passes near
+   the poles lets you see most of the planet.
+
+
+TAKE YOUR FIRST IMAGE
+1. Right-click the radar and choose, in this order:
+      Deploy SAR Antenna
+      Activate Radar
+      Open Radar Console
+2. Choose "Scan" and press "Capture image".
+
+The four modes:
+   Scan    100 x 100 km   overview
+   Strip    20 x 100 km   long strip, more detail
+   Spot     10 x 10 km    one place
+   Dwell     2 x 2 km     most detail
+
+
+PHOTOGRAPH THE SPACE CENTER
+1. Choose "Dwell".
+2. Press "Aim by incidence" so it changes to "Aim at coordinates".
+3. Type   -0.0972   and   -74.6177
+4. Press "Schedule next pass" and time warp. The image is taken
+   automatically when the satellite passes.
+
+Sharper images: Settings > High or Ultra (takes longer).
+Exported images are saved in Screenshots/KSAR in the game folder.
+
+
+IF SOMETHING IS WRONG
+- The part is missing: check step 5 above. A common mistake is
+  GameData/GameData/KSAR.
+- "Insufficient power": add batteries, solar panels or RTGs.
+- "Target incidence is outside 15-50": the satellite is too close to or
+  too far from the target. Use "Schedule next pass".
+- Anything else: send the file KSP.log from the game folder.
+
+
+UNINSTALL
+Close KSP and delete GameData/KSAR. Craft that use the radar part will
+no longer load.
